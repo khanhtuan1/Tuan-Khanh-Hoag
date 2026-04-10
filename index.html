@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Developer Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(-45deg, #4facfe, #00f2fe, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    color: white;
+    text-align: center;
+}
+
+/* nền chuyển màu */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* 🔥 TOÀN BỘ CHỮ GLOW */
+* {
+    text-shadow: 0 0 5px #fff,
+                 0 0 10px #00f2fe,
+                 0 0 15px #00f2fe,
+                 0 0 20px #00f2fe;
+}
+
+/* avatar */
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    animation: glow 3s infinite linear;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 15px red; }
+    50% { box-shadow: 0 0 25px cyan; }
+    100% { box-shadow: 0 0 15px purple; }
+}
+
+/* tiêu đề mạnh hơn */
+h1 {
+    font-size: 32px;
+    animation: neon 2s infinite alternate;
+}
+
+@keyframes neon {
+    0% { color: #fff; text-shadow: 0 0 10px #fff; }
+    50% { color: #00f2fe; text-shadow: 0 0 25px #00f2fe; }
+    100% { color: #ff00ff; text-shadow: 0 0 30px #ff00ff; }
+}
+
+.container {
+    margin-top: 80px;
+}
+
+.box {
+    margin-top: 30px;
+    background: rgba(0,0,0,0.3);
+    display: inline-block;
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.qr {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- 🔥 THAY LINK ẢNH -->
+<img src="https://cdn.discordapp.com/attachments/1437628746210476072/1492138330521997443/IMG_3913.jpg?ex=69da3d9c&is=69d8ec1c&hm=b766d768d88f454230218288bc13169692fbfabc0fd930a722d3a8f8b72c7fe7&" class="avatar">
+
+<h1>Tuan Khanh Hoang</h1>
+
+<p>📱 Zalo: 0839601749</p>
+<p>💳 VietQR: 0964598199999</p>
+<p>👤 Tran Van Tuan</p>
+<p>🏦 VCB</p>
+<p>💻 Python | Java | NodeJS |HTML</p>
+
+<div class="box">
+<h3>QR Thanh Toán</h3>
+
+<!-- 🔥 THAY LINK QR -->
+<img src="https://cdn.discordapp.com/attachments/1437628746210476072/1492137651048812606/IMG_3951.png?ex=69da3cfa&is=69d8eb7a&hm=ad6c62b93194504a0cccb72b432d27c5220d2590a472a641aa3ffd0eb4a2bbc6&" class="qr">
+</div>
+
+<br>
+<button class="btn" onclick="copyPhone()">Copy SĐT</button>
+
+</div>
+
+<script>
+function copyPhone() {
+    navigator.clipboard.writeText("0839601749");
+    alert("Đã copy!");
+}
+</script>
+
+</body>
+</html>
